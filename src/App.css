@@ -1,0 +1,10 @@
+div {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: space-between;
+}
+h1 {
+    color: rgba(156,29,43,0.98);
+    font-size: 36px;
+}
